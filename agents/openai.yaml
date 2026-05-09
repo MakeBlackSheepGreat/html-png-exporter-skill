@@ -1,0 +1,4 @@
+interface:
+  display_name: "HTML 长图制作器"
+  short_description: "制作可预览、可切换风格并导出完整 PNG 的 HTML 长图。"
+  default_prompt: "使用 $html-png-exporter 把内容整理成单文件 HTML 长图，并保留右上角导出图片按钮。"
